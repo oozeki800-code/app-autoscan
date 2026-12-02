@@ -1,0 +1,35 @@
+{
+  "mpn_exe": "C:\\Program Files (x86)\\Canon\\MP Navigator EX 2.0\\mpnex20.exe",
+  "save_dir": "D:\\スキャンデータ\\Mpnavigator",
+
+  "target_mb": 20.0,
+  "max_spin_clicks": 400,
+
+  "timeouts_sec": {
+    "start": 60,
+    "scangear_open": 60,
+    "preview": 120,
+    "scan": 300,
+    "save": 120
+  },
+
+  "close_mp_navigator": true,
+
+  "detect": {
+    "saturation": 40,
+    "darkness": 150
+  },
+
+  "ids": {
+    "oneclick_open_button": 740,
+    "oneclick_scan_button": 1413,
+    "preview": 1343,
+    "scan": 1344,
+    "rect_tool": 7561,
+    "delete_crop": 7555,
+    "preview_area": 1000,
+    "scale_edit": 1324,
+    "scale_spin": 1325,
+    "data_size": 1327
+  }
+}
